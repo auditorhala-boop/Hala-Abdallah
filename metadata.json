@@ -1,0 +1,6 @@
+{
+  "name": "كورس المراجعة الخارجية",
+  "description": "التدريب العملي والتطبيقي علي معايير المراجعة الدولية والمصرية وأوراق عمل مختلفة للفحص والدورات المستندية واعداد ملف المراجعة وتقرير مراقب الحسابات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
